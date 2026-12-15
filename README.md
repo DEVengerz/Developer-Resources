@@ -221,6 +221,6 @@ If this project helps you, consider giving it a ⭐. It helps others discover th
 
 <br>
 
-<a href="#-developer-resources">Back to top ↑</a>
+<a href="#-overview">Back to top ↑</a>
 
 </div>
