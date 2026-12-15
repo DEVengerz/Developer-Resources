@@ -1,0 +1,16 @@
+{
+  "name": "Frontend",
+  "description": "HTML, CSS, JavaScript and building user interfaces for the web.",
+  "resources": [
+    {
+      "id": "mdn-web-docs",
+      "title": "MDN Web Docs",
+      "url": "https://developer.mozilla.org/",
+      "description": "Reference documentation and guides for HTML, CSS, JavaScript and web APIs.",
+      "type": "docs",
+      "level": "beginner",
+      "tags": ["html", "css", "javascript"],
+      "free": true
+    }
+  ]
+}
