@@ -5,16 +5,13 @@
 <p>
   <strong>A curated space for discovering tools, learning materials, and resources that make developers better.</strong>
 </p>
-
 <p>
-  <a href="https://github.com/DEVengerz/Developer-Resources/stargazers"><img src="https://img.shields.io/github/stars/DEVengerz/Developer-Resources?style=flat-square&logo=github&label=Stars&color=F5C542" alt="Stars"></a>
-  <a href="https://github.com/DEVengerz/Developer-Resources/network/members"><img src="https://img.shields.io/github/forks/DEVengerz/Developer-Resources?style=flat-square&logo=github&label=Forks&color=58A6FF" alt="Forks"></a>
-  <a href="https://github.com/DEVengerz/Developer-Resources/issues"><img src="https://img.shields.io/github/issues/DEVengerz/Developer-Resources?style=flat-square&logo=github&label=Issues&color=E3B341" alt="Issues"></a>
-  <a href="https://github.com/DEVengerz/Developer-Resources/pulls"><img src="https://img.shields.io/github/issues-pr/DEVengerz/Developer-Resources?style=flat-square&logo=github&label=Pull%20Requests&color=3FB950" alt="Pull Requests"></a>
-  <a href="https://github.com/DEVengerz/Developer-Resources/graphs/contributors"><img src="https://img.shields.io/github/contributors/DEVengerz/Developer-Resources?style=flat-square&logo=github&label=Contributors&color=BC8CFF" alt="Contributors"></a>
-  <a href="https://github.com/DEVengerz/Developer-Resources/commits"><img src="https://img.shields.io/github/last-commit/DEVengerz/Developer-Resources?style=flat-square&logo=git&label=Last%20update&color=58A6FF" alt="Last commit"></a>
+  <a href="https://github.com/DEVengerz/Developer-Resources/stargazers"><img src="https://img.shields.io/github/stars/DEVengerz/Developer-Resources?style=for-the-badge&logo=github&labelColor=0D1117&color=2563EB" alt="Stars" /></a>
+  <a href="https://github.com/DEVengerz/Developer-Resources/forks"><img src="https://img.shields.io/github/forks/DEVengerz/Developer-Resources?style=for-the-badge&logo=github&labelColor=0D1117&color=2563EB" alt="Forks" /></a>
+  <a href="https://github.com/DEVengerz/Developer-Resources/graphs/contributors"><img src="https://img.shields.io/github/contributors/DEVengerz/Developer-Resources?style=for-the-badge&labelColor=0D1117&color=2563EB" alt="Contributors" /></a>
+  <a href="https://github.com/DEVengerz/Developer-Resources/commits/main"><img src="https://img.shields.io/github/last-commit/DEVengerz/Developer-Resources?style=for-the-badge&labelColor=0D1117&color=2563EB" alt="Last commit" /></a>
 </p>
-
+ 
 <p>
   <a href="#-overview">Overview</a> &nbsp;•&nbsp;
   <a href="#-resource-categories">Categories</a> &nbsp;•&nbsp;
@@ -184,43 +181,16 @@ Found something useful? Help the collection reach more developers.
     <img src="https://img.shields.io/badge/Explore-Repository-8957E5?style=for-the-badge&logo=github" alt="Explore repository">
   </a>
 </p>
+ 
 
-If this project helps you, consider giving it a ⭐. It helps others discover the collection too.
-
-## ✦ Repository activity
-
-<div align="center">
-
-<a href="https://github.com/DEVengerz/Developer-Resources/graphs/contributors">
-  <img src="https://contrib.rocks/image?repo=DEVengerz/Developer-Resources" alt="Contributors to Developer Resources"/>
-</a>
-
-<br><br>
-
-<a href="https://github.com/DEVengerz/Developer-Resources/graphs/commit-activity">
-  <img src="https://img.shields.io/github/commit-activity/m/DEVengerz/Developer-Resources?style=for-the-badge&label=Monthly%20activity" alt="Monthly commit activity"/>
-</a>
-
-<a href="https://github.com/DEVengerz/Developer-Resources/commits">
-  <img src="https://img.shields.io/github/commit-activity/y/DEVengerz/Developer-Resources?style=for-the-badge&label=Yearly%20activity" alt="Yearly commit activity"/>
-</a>
-
-</div>
-
----
-
-<div align="center">
+<h3 align="center">
+  <strong>
+    If this project helps you, consider giving it a ⭐.
+    It helps others discover the collection too.
+  </strong>
+</h3>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:2563EB,55:172554,100:0D1117" width="100%" alt="Footer banner"/>
 
-### Keep exploring. Keep learning. Keep building.
-
-**A better developer journey starts with sharing what we discover.**
-
-<sub>Maintained by <a href="https://github.com/DEVengerz">DEVengerz</a> · Built for the developer community</sub>
-
-<br>
-
-<a href="#-overview">Back to top ↑</a>
 
 </div>
