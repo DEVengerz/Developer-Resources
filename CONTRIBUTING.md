@@ -27,6 +27,28 @@ Before submitting a contribution, please make sure:
 
 Please avoid submitting spam, promotional content, referral links, or duplicate resources.
 
+## Accessibility Tags (`a11yFeatures`)
+
+We want **Developer-Resources** to be inclusive and helpful for all developers, including those using assistive technologies. When adding or updating a resource in the `README`, you can optionally note verified accessibility features using the tag names below.
+
+### Available Tags & Quick Checklist
+
+You do not need to be an accessibility expert to add these tags. Use this 2-minute checklist before including them:
+
+- `captions`: For video or audio resources, check that accurate closed captions or a full text transcript are available.
+- `keyboard-friendly`: Open the link and navigate using only the keyboard (`Tab` / `Shift` + `Tab` to move between elements, `Enter` and `Space` to activate links/buttons/checkboxes, `Arrow` keys for menus or tabs, and `Escape` to close modals or dropdowns). You should be able to operate the interface smoothly with a clearly visible focus indicator and no keyboard traps.
+- `high-contrast`: Text is clearly readable against its background, and the site supports dark/light themes or system contrast preferences without hiding content.
+- `text-alternative`: Visual tutorials, diagrams, or interactive sandboxes include clear written explanations so the concept can be understood without relying solely on visuals.
+- `screen-reader-tested`: Reserved for resources tested with a screen reader (such as NVDA, VoiceOver, or JAWS) or widely recognized for strong semantic HTML (e.g., MDN Web Docs).
+
+Full list of tags: `captions`, `keyboard-friendly`, `high-contrast`, `text-alternative`, `screen-reader-tested`.
+
+### Example Entry
+
+- [MDN Web Docs](https://developer.mozilla.org) - Documentation for web technologies. (`a11y`: `keyboard-friendly`, `high-contrast`, `screen-reader-tested`)
+
+> Note: Only include tags you have personally verified. If you are unsure, simply omit them—accessibility tags are completely optional.
+
 ## How to Contribute
 
 1. Fork this repository.
