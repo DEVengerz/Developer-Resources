@@ -19,6 +19,7 @@ Add an entry to the matching file in [`data/`](../data):
 |---|---|
 | `id` | Unique, lowercase with dashes |
 | `url` | Must start with `https://` |
+| `title`, `description` | Plain text, no `<` or `>` |
 | `description` | Max 200 characters |
 | `type` | `article`, `book`, `course`, `docs`, `tool` or `video` |
 | `level` | `beginner`, `intermediate` or `advanced` |

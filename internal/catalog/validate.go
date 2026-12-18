@@ -56,12 +56,8 @@ func (c *checker) category(f sourceFile) Category {
 	if !slugPattern.MatchString(f.slug) {
 		add(`file name must be lowercase words separated by dashes, like "web-design.json"`)
 	}
-	if blank(f.data.Name) {
-		add(`"name" is required`)
-	}
-	if blank(f.data.Description) {
-		add(`"description" is required`)
-	}
+	checkText("name", f.data.Name, add)
+	checkText("description", f.data.Description, add)
 	if len(f.data.Resources) == 0 {
 		add(`"resources" needs at least one resource`)
 	}
@@ -94,16 +90,11 @@ func (c *checker) resource(f sourceFile, index int, r rawResource) Resource {
 		}
 	}
 
-	if blank(r.Title) {
-		add(`"title" is required`)
-	}
-
+	checkText("title", r.Title, add)
 	c.checkURL(r.URL, fmt.Sprintf("%s (%s)", where, f.path), add)
 
-	switch n := utf8.RuneCountInString(strings.TrimSpace(r.Description)); {
-	case n == 0:
-		add(`"description" is required`)
-	case n > maxDescriptionLength:
+	checkText("description", r.Description, add)
+	if n := utf8.RuneCountInString(strings.TrimSpace(r.Description)); n > maxDescriptionLength {
 		add(`"description" is %d characters long; the limit is %d`, n, maxDescriptionLength)
 	}
 
@@ -159,6 +150,18 @@ func normalizeURL(u *url.URL) string {
 		key += "?" + u.RawQuery
 	}
 	return key
+}
+
+// checkText requires plain text: not empty, and no < or > so it can't
+// contain HTML. Apps showing this text should still escape it; this is an
+// extra safety net against XSS.
+func checkText(field, value string, add func(string, ...any)) {
+	switch {
+	case blank(value):
+		add(`%q is required`, field)
+	case strings.ContainsAny(value, "<>"):
+		add(`%q can't contain < or > (HTML is not allowed)`, field)
+	}
 }
 
 func checkChoice(field, value string, allowed []string, add func(string, ...any)) {

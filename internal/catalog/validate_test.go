@@ -71,6 +71,8 @@ func TestValidateResourceProblems(t *testing.T) {
 		{"http url", func(r *rawResource) { r.URL = "http://example.com" }, `"url" must start with https://`},
 		{"missing description", func(r *rawResource) { r.Description = "" }, `"description" is required`},
 		{"long description", func(r *rawResource) { r.Description = strings.Repeat("a", 201) }, "the limit is 200"},
+		{"html in title", func(r *rawResource) { r.Title = `<img src=x onerror=alert(1)>` }, `"title" can't contain < or >`},
+		{"html in description", func(r *rawResource) { r.Description = "<script>alert(1)</script>" }, `"description" can't contain < or >`},
 		{"missing type", func(r *rawResource) { r.Type = "" }, `"type" is required`},
 		{"unknown type", func(r *rawResource) { r.Type = "podcast" }, `"type" must be one of`},
 		{"unknown level", func(r *rawResource) { r.Level = "expert" }, `"level" must be one of`},
@@ -108,6 +110,8 @@ func TestValidateCategoryProblems(t *testing.T) {
 		{"missing name", func(f *sourceFile) { f.data.Name = "" }, `"name" is required`},
 		{"missing description", func(f *sourceFile) { f.data.Description = " " }, `"description" is required`},
 		{"no resources", func(f *sourceFile) { f.data.Resources = nil }, `"resources" needs at least one resource`},
+		{"html in name", func(f *sourceFile) { f.data.Name = "<b>Frontend</b>" }, `"name" can't contain < or >`},
+		{"html in description", func(f *sourceFile) { f.data.Description = "<i>Web</i>" }, `"description" can't contain < or >`},
 	}
 	for _, tt := range tests {
 		t.Run(tt.name, func(t *testing.T) {
