@@ -1,0 +1,2 @@
+# Generated API, built by `go run ./cmd/build` and deployed by CI
+dist/
